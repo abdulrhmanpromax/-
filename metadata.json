@@ -1,0 +1,6 @@
+{
+  "name": "ذَكِّر",
+  "description": "تطبيق أذكار وتذكير بالصلاة على النبي ﷺ بمعيار Apple iOS 18 مع دعم الأصوات المخصصة ووضع قراءة غامر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

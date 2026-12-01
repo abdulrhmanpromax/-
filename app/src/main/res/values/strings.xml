@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ذَكِّر</string>
+
+    <!-- 4 Apple iOS 18 Navigation Tabs -->
+    <string name="nav_today">اليوم</string>
+    <string name="nav_adhkar">الأذكار</string>
+    <string name="nav_reminders">المنبّهات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Notification Channels & Actions -->
+    <string name="channel_high_name">منبّهات ذَكِّر الفورية</string>
+    <string name="channel_high_desc">إشعارات فورية للتذكير بالصلاة على النبي ﷺ والأذكار اليومية</string>
+    <string name="channel_gentle_name">تذكيرات ذَكِّر الهادئة</string>
+    <string name="channel_gentle_desc">إشعارات هادئة في شريط التنبيهات</string>
+    <string name="notif_action_done">تم الذكر ✓</string>
+    <string name="notif_action_speak">إعادة الصوت</string>
+    <string name="notif_action_stop">إيقاف</string>
+
+    <!-- Developer Credit -->
+    <string name="developer_label">المطور</string>
+    <string name="developer_name">عبد الرحمن الذرحاني</string>
+    <string name="app_version_label">الإصدار 2.0 (iOS 18 Design)</string>
+</resources>
